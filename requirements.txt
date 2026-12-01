@@ -1,0 +1,7 @@
+pymupdf
+pandas
+openpyxl
+pydantic>=2
+langchain-core
+langchain-ollama
+pytest

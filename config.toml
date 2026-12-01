@@ -1,0 +1,15 @@
+# Caminhos relativos a raiz do repositorio. Ajuste conforme necessario.
+[paths]
+pdfs            = "data/raw/pdfs"                    # <ano>/<mes>/bsNNN.pdf
+terceira_parte  = "data/interim/3a_parte"            # JSONs com o texto da 3a parte
+consolidado     = "data/interim/3a_parte_consolidado.json"
+datas_csv       = "data/interim/boletins_datas.csv"
+estruturado     = "data/interim/estruturado"         # saida do LLM
+normalizado     = "data/interim/normalizado"         # campo bs normalizado
+enriquecido     = "data/interim/enriquecido"         # data_bs preenchida
+pessoas         = "data/processed/pessoas_identificadas"
+tabela_csv      = "data/processed/tabela_consolidada_atos.csv"
+tabela_xlsx     = "data/processed/tabela_consolidada_atos.xlsx"
+
+[llm]
+modelo = "orcarouter/Qwen3.8-27B-Uncensored:q4_K_M"   # modelo servido pelo Ollama local

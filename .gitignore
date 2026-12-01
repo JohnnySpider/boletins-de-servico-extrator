@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# dados (podem conter informacao pessoal de servidores): nao versionar
+data/raw/*
+data/interim/*
+data/processed/*
+!data/**/.gitkeep

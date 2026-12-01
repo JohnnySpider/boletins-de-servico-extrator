@@ -1,0 +1,19 @@
+[project]
+name = "boletins-llm"
+version = "0.1.0"
+description = "Extracao de atos administrativos dos Boletins de Servico (3a parte) com LLM"
+requires-python = ">=3.11"
+dependencies = ["pymupdf", "pandas", "openpyxl", "pydantic>=2", "langchain-core", "langchain-ollama"]
+
+[project.scripts]
+boletins = "boletins.pipeline:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
