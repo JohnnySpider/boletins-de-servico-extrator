@@ -45,6 +45,10 @@ python -m boletins run --dry-run              # só mostra o plano
 pytest
 ```
 
+## Dados sintéticos para teste
+
+`python scripts/gerar_pdfs_teste.py` gera 6 PDFs em `data/raw/pdfs/` para exercitar a pipeline sem dados reais. **Esses dados são sintéticos**: nomes, matrículas, portarias e processos são inventados, e cada PDF traz o aviso "DOCUMENTO SINTÉTICO" no cabeçalho e no rodapé (e nos metadados). Eles não são Boletins de Serviço oficiais e não devem ser misturados a dados reais; apague `data/raw/pdfs/` e `data/interim/` antes de processar documentos de verdade.
+
 ## Observações
 
 - A estrutura `<ano>/<mes>/arquivo` é obrigatória: as etapas 2, 4 e 5 extraem ano e mês do caminho.
